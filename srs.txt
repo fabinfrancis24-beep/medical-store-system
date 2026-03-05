@@ -1,0 +1,3 @@
+srs 
+
+Medical Store Management Systems (MSMS) streamline pharmacy operations by automating inventory tracking, billing, and record-keeping, replacing manual processes with efficient, cloud-based, or desktop software.
